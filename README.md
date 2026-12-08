@@ -1,3 +1,5 @@
+![Go CI](https://github.com/fikriandarlan/webhook-engine/actions/workflows/ci.yml/badge.svg)
+
 # Webhook Delivery & Retry Engine
 
 A fault-tolerant, concurrent **Webhook Delivery & Retry Engine** built with **Go (Golang)** and **PostgreSQL** following **Clean Architecture** principles. Designed to guarantee reliable event delivery to external client endpoints with cryptographic HMAC-SHA256 signing, idempotent ingestion, concurrent worker pools, exponential backoff with jitter, and Dead Letter Queue (DLQ) replay capabilities.
